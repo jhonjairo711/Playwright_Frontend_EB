@@ -1,0 +1,13 @@
+{
+  "name": "prueba-frontend-eb",
+  "version": "1.0.0",
+  "description": "Pruebas automatizadas de reserva de hoteles con Playwright",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1"
+  }
+}
